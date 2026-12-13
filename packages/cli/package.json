@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@contextlint/core": "workspace:*",
-    "@inquirer/prompts": "^8.8.1",
+    "@inquirer/prompts": "^9.0.0",
     "commander": "^15.1.0"
   },
   "publishConfig": {

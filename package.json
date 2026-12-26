@@ -16,12 +16,12 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.17.0",
-    "markdownlint-cli2": "^0.24.2",
+    "markdownlint-cli2": "^0.25.0",
     "typescript": "^6.0.2",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   }
 }
